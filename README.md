@@ -1,10 +1,13 @@
 <div align="center">
+  <img src="assets/space-banner.svg" alt="Space Banner" width="100%" />
+  
+  <br/>
 
-# Hello there, I'm SkyDropTech 👋
+# Hello there, I'm SkyDropTech 🚀
 
 **Full-Stack Developer | Crafting Modern Web Applications**
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=00F79C&center=true&vCenter=true&width=500&lines=Frontend:+React,+JavaScript;Backend:+FastAPI,+MongoDB;I+turn+ideas+into+scalable+apps!)]()
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=Frontend:+React,+JavaScript;Backend:+FastAPI,+MongoDB;I+turn+ideas+into+scalable+apps!)]()
 
 A passionate developer focused on creating seamless, user-centric web applications. I love bridging the gap between intuitive front-end interfaces and robust, efficient back-end architectures.
 
@@ -41,8 +44,8 @@ I work with a modern stack to build fast, responsive, and data-driven applicatio
 ### 📊 GitHub Performance
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SkyDropTech&show_icons=true&theme=transparent&hide_border=true&title_color=00F79C&text_color=888888&icon_color=00F79C&bg_color=00000000" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=SkyDropTech&theme=transparent&hide_border=true&title_color=00F79C&text_color=888888&icon_color=00F79C&background=00000000" alt="GitHub Streak" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SkyDropTech&show_icons=true&title_color=00e5ff&text_color=a3b8cc&icon_color=ff007a&bg_color=050510&border_color=30363d&border_radius=15" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=SkyDropTech&title_color=00e5ff&text_color=a3b8cc&icon_color=ff007a&background=050510&border=30363d&border_radius=15" alt="GitHub Streak" width="48%" />
 </div>
 
 <br/>
