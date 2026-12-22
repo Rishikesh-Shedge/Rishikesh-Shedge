@@ -1,107 +1,58 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=SkyDropTech&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Navigating%20the%20code%20universe%2C%20one%20commit%20at%20a%20time%20🚀&descAlignY=55&descSize=18"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=8A7FFF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%7C+Space+Explorer+%F0%9F%9A%80;Crafting+Modern+Web+Applications;React+%2B+FastAPI+%2B+MongoDB;Currently+orbiting%3A+Clean+Code+%26+APIs" alt="Typing SVG" />
-
+<img src="banner_animated.svg" width="100%" alt="Rishikesh Shedge, second-year IT at AIT Pune, building backend systems in Python and FastAPI">
 </div>
 
-<p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2600&pause=900&color=4E8C57&width=620&height=44&lines=backend+systems+in+Python+and+FastAPI;auth+from+the+inside+out;building+things+that+fail+loudly" alt="backend systems in Python and FastAPI, auth from the inside out, building things that fail loudly">
 
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/213844263-a8897a51-32f4-4b3b-b5c2-e1528b89f6f3.gif" width="500">
-</div>
+Second-year IT student at Army Institute of Technology, Pune, building backend systems in Python and FastAPI.
 
 ---
 
-## 🛰️ Mission Briefing
+**WORKING ON**
 
-```yaml
-launch_site: "Earth"
-callsign: "SkyDropTech"
-role: "Full-Stack Developer"
-current_orbit: "React ⚛️  +  FastAPI 🐍  +  MongoDB 🍃"
-objective: "Building fast, scalable, user-centric web applications"
-fun_fact: "10% writing code, 90% optimizing it ⚡"
-status: "🟢 Actively exploring new galaxies of tech"
-```
+[**AuthShield**](https://github.com/Rishikesh-Shedge/AuthShield): an authentication service built from the primitives up. JWT access and refresh tokens, one session per login, rotation on every refresh, and revocation that takes effect on the next request instead of the next deploy.
 
-- 🌌 Currently building scalable web applications using **React & FastAPI**
-- 🪐 Constantly exploring advanced **Database Optimization (MongoDB)** & modern UI/UX principles
-- 💫 Passionate about clean code, API design, and automation
-- 🛸 Ask me about Frontend components, RESTful APIs, or version control
-- 📡 Always transmitting on: open source & collaborative builds
+[**CropGuard**](https://github.com/Rishikesh-Shedge/CropGaurd): a crop-disease classifier for farmers, MobileNetV3 trained on PlantVillage and measured two ways. **98.5%** on held-out lab images, **72%** on deliberately degraded field-like images. Marathi treatment screens, and geotagged reports that roll up into a district outbreak map.
+
+[**E-Yantra**](https://github.com/Rishikesh-Shedge/E-Yantra): a wildlife camera-trap pipeline. YOLO-World for open-vocabulary detection, ByteTrack to keep one animal as one identity across frames.
 
 ---
 
-## 🚀 Onboard Systems — Tech Arsenal
+**SHIPPED**
 
-<div align="center">
+[**GigScore**](https://gigscoretracker.vercel.app): a fintech underwriting platform, live.
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,py,fastapi,mongodb,bootstrap,git,github&theme=dark" />
-
-</div>
-
-<div align="center">
-
-| 🌐 Frontend | ⚙️ Backend | 🗄️ Database | 🛠️ Tools |
-|:---:|:---:|:---:|:---:|
-| HTML5, CSS3, JavaScript, React | Python, FastAPI | MongoDB | Git, GitHub, Bootstrap |
-
-</div>
+[**PDFly**](https://pdfly-liart.vercel.app/): a desktop app that turns a batch of images into a PDF, live.
 
 ---
 
-## 📊 Mission Control — GitHub Stats
+**LEARNING**
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SkyDropTech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8A7FFF&icon_color=8A7FFF&text_color=c9d1d9"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SkyDropTech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8A7FFF&text_color=c9d1d9"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SkyDropTech&theme=tokyonight&hide_border=true&background=0d1117&ring=8A7FFF&fire=FF6B6B&currStreakLabel=8A7FFF"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SkyDropTech&theme=react-dark&hide_border=true&bg_color=0d1117&color=8A7FFF&line=8A7FFF&point=ffffff"/>
-</div>
+FastAPI in depth: dependency injection, background tasks, structured logging. Then Postgres, then Docker.
 
 ---
 
-## 🌠 Contribution Galaxy
+**TOOLS**
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" alt="snake animation"/>
-</div>
+<img src="https://img.shields.io/static/v1?label=&message=Python&color=2E6035&labelColor=12140F&style=flat-square&logo=python&logoColor=F6F1E6" alt="Python"> <img src="https://img.shields.io/static/v1?label=&message=FastAPI&color=2E6035&labelColor=12140F&style=flat-square&logo=fastapi&logoColor=F6F1E6" alt="FastAPI"> <img src="https://img.shields.io/static/v1?label=&message=TypeScript&color=2E6035&labelColor=12140F&style=flat-square&logo=typescript&logoColor=F6F1E6" alt="TypeScript"> <img src="https://img.shields.io/static/v1?label=&message=React&color=2E6035&labelColor=12140F&style=flat-square&logo=react&logoColor=F6F1E6" alt="React"> <img src="https://img.shields.io/static/v1?label=&message=MongoDB&color=2E6035&labelColor=12140F&style=flat-square&logo=mongodb&logoColor=F6F1E6" alt="MongoDB">
 
 ---
 
-## 🪐 Featured Repositories
+**ELSEWHERE**
 
-<div align="center">
+[GitHub](https://github.com/Rishikesh-Shedge)
 
-<a href="#"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SkyDropTech&repo=SkyDropTech&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8A7FFF"/></a>
-<a href="#"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SkyDropTech&repo=CodeForces_Problems&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8A7FFF"/></a>
-
-</div>
+<!-- Add these when you want them public, then delete this comment:
+[Email](mailto:you@example.com) · [LinkedIn](https://www.linkedin.com/in/your-handle)
+-->
 
 ---
 
-## 📡 Incoming Transmissions
+**STATS**
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=SkyDropTech&label=Profile%20Views&color=8A7FFF&style=for-the-badge"/>
-</div>
+<img src="https://github-readme-stats.vercel.app/api?username=Rishikesh-Shedge&show_icons=true&hide=stars,prs,issues,contribs&hide_rank=true&title_color=F6F1E6&icon_color=7FB98A&text_color=F6F1E6&bg_color=12140F&border_color=2E6035" alt="Rishikesh Shedge's GitHub stats">
 
-<div align="center">
+**CONTRIBUTIONS**
 
-*"Somewhere, something incredible is waiting to be committed."* 🌌
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
-
-</div>
+<img src="https://raw.githubusercontent.com/Rishikesh-Shedge/Rishikesh-Shedge/output/github-snake-dark.svg#gh-dark-mode-only" alt="Contribution graph animated as a snake" width="100%">
+<img src="https://raw.githubusercontent.com/Rishikesh-Shedge/Rishikesh-Shedge/output/github-snake.svg#gh-light-mode-only" alt="Contribution graph animated as a snake" width="100%">
